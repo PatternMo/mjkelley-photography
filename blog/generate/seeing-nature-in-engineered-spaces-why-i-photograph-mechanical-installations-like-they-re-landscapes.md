@@ -62,7 +62,7 @@ Another way to think about a mindset is that it is an adaptable piece of artisti
 
 At first glance, garages are undesirable places, with not that much to offer. Little to no light. Dirty, dark, boxy.
 
-> "I find it challenging to extract beauty out of something that most people would dismiss as being uninteresting or just kind of ugly." —[Christopher Payne](https://blog.interface.com/finding-art-industry-interview-chris-payne/), photographer
+> "I find it challenging to extract beauty out of something that most people would dismiss as being uninteresting or just kind of ugly." —[Christopher Payne](https://web.archive.org/web/20260614000741/https://blog.interface.com/finding-art-industry-interview-chris-payne/), photographer
 
 The first parking garages I shot were amenities for residential apartment buildings. Same feel, different subject. For the engineering client, the mechanical parking systems inside these residential garages included platforms that lift, slide, or shuffle cars around the floor, or up several stories in the air, and even hide them below ground, so more of them fit in the same cubed space. This was a whole new subject for me. And I was excited about it because it presented challenges I hadn’t faced before.
 

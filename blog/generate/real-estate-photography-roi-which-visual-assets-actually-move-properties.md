@@ -60,7 +60,7 @@ Aerial photography provides a complete overview of a property and exterior space
 
 Online tours give immediate access to potential buyers from their own home. I once thought 3D tours were gimmicky add-ons, but buyers rely on these heavily. When paired with quality professional photography, a 3D virtual tour can **reduce time on market by up to 31% and help properties sell for up to 9% more** ([Matterport](https://matterport.com/blog/3d-tours-properties-sell-31-faster-and-higher-price)). Add an interactive floor plan with a 3D tour, and homes are 22% more likely to sell within 30 days ([Zillow](https://www.zillow.com/research/3d-tours-virtual-tools-popular-29650/)).
 
-Virtual tours also command higher quality offers according to past studies: ["70% of sellers with virtual tours received at least one all-cash offer, compared to 56% without"](https://showingtime.com/lo/real-estate-listing-marketing-plan-guide).
+Virtual tours also command higher quality offers according to past studies: [70% of sellers with virtual tours reported at least one all-cash offer, compared to 56% without](https://showingtime.com/lo/real-estate-listing-marketing-plan-guide).
 
 I'd speculate that most younger buyers are tech-savvy and value good digital experiences. This makes sense when you consider the Bay Area demographic. Think about how people choose restaurants based on Yelp photos or DoorDash images—just pictures and text, but vital to decision-making. According to [Zillow](https://www.zillow.com/research/buyers-housing-trends-report-2023-32978/), **67% of buyers want more listings to include 3D tours.** Virtual tours build confidence in potential buyers before scheduling showings.
 

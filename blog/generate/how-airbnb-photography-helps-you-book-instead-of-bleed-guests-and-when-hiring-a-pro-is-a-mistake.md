@@ -176,7 +176,7 @@ Whether the math works for a pro photography session or not, how your property i
 
 ## Wide Versus Realistic, and Where the Line Gets Drawn
 
-Almost all the advice pushes for wide. [Photography guides tell hosts](https://community.withairbnb.com/t5/Host-guides/GUIDE-How-to-best-photograph-your-home-with-your-smartphone/m-p/1904227) that a wide lens makes rooms look larger. Clients even ask for wides.
+Almost all the advice pushes for wide. [Photography guides tell hosts](https://communitycenter.airbnb.com/forum/462465cf-cf41-4866-99fd-4c675f98a1c9/post/bGVnYWN5X2Nj_1904227) that a wide lens makes rooms look larger. Clients even ask for wides.
 
 But guests push back from the other side. [One guest on Reddit](https://www.reddit.com/r/AirBnB/comments/12tz0lh/how_to_tell_a_host_that_the_pictures_are_deceptive/), after a stay: "Pictures with filters and possibly a wide lens showed a basic Airbnb much bigger that [sic] it really is... This is the first time I feel I want to complain and leave a bad review because of the stark difference."
 
@@ -191,7 +191,7 @@ Sometimes it goes past the review: [Airbnb's refund policy](https://www.airbnb.c
 <figcaption>Haight Street Victorian Kitchen, San Francisco, CA.</figcaption>
 </figure>
 
-Hosts themselves are split on it. Some treat wide-angle as standard practice and swear by it. [One longtime host](https://community.withairbnb.com/t5/Hosting/Usage-of-professional-pictures-to-delude-guests/m-p/927744) skips professional photos entirely: "I'd prefer guest be pleasantly surprised rather than disappointed." And [one veteran contributor](https://community.withairbnb.com/t5/Ask-about-your-listing/Important-thing-to-be-aware-of-before-using-Airbnb-professional/m-p/1042262) on Airbnb's own forum argues that professional photography is exactly what's making listings look like something they aren't—that the rise in pro photos brought a rise in accuracy complaints.
+Hosts themselves are split on it. Some treat wide-angle as standard practice and swear by it. One longtime host skips professional photos entirely: "I'd prefer guest be pleasantly surprised rather than disappointed." And one veteran contributor on Airbnb's own forum argues that professional photography is exactly what's making listings look like something they aren't—that the rise in pro photos brought a rise in accuracy complaints.
 
 Here is my take: the widest I go is 20mm. A lot of real estate photography uses the ultrawide 14mm or 16mm focal lengths and corrects the distortion in software, and I don't like what that does to a room. Everything is in the frame at once, instead of a specific composition that draws the eye to the uniqueness of that room and what it offers.
 
