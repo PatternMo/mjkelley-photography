@@ -42,8 +42,6 @@ Heavy wear tells you it got used hard, or the owner wasn’t careful, or it came
 <figcaption>1975 BMW 3.0CSi, damaged seat profile, Berkeley, CA.</figcaption>
 </figure>
 
-It made me start taking those shots more seriously than purely documenting.
-
 Stitching tells the same story at a smaller scale. Fresh stitching on a nice sports car sits almost lifted off the seat, with its own texture. Worn stitching presses into the material until it stops standing out, even with a directional cross light shining over it. Photographing the stitching in different spots, you’ll notice whether it’s naturally recessed or inconsistent. I shoot those seams with a wide prime from two or three inches away: the lip, the backrest, the headrest, framed the same on every seat in the car.
 
 <figure>
